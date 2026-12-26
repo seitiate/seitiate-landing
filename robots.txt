@@ -1,8 +1,5 @@
 User-agent: *
-Disallow: /
-
-User-agent: Googlebot
-Disallow: /
+Allow: /
 
 User-agent: Google-Extended
 Disallow: /
@@ -26,9 +23,6 @@ User-agent: PerplexityBot
 Disallow: /
 
 User-agent: Bytespider
-Disallow: /
-
-User-agent: Applebot
 Disallow: /
 
 User-agent: Applebot-Extended
